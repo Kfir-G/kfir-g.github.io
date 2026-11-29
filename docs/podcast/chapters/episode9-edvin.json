@@ -1,0 +1,14 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    { "startTime": 0, "title": "Introduction to Edvin Teskeredžić's Background" },
+    { "startTime": 160, "title": "Academic Roots and the Shift in AI" },
+    { "startTime": 375, "title": "Designing AI Backends with FastAPI and Pydantic AI" },
+    { "startTime": 700, "title": "Evaluating Non-Deterministic LLM Outputs" },
+    { "startTime": 1080, "title": "Securing AI Systems and MCP Servers" },
+    { "startTime": 1510, "title": "Measuring AI Quality and Business Alignment" },
+    { "startTime": 1940, "title": "Mentoring Engineers and Code Reviews in the AI Era" },
+    { "startTime": 2370, "title": "FastAPI Conference in Amsterdam and Constrained Optimism" },
+    { "startTime": 2690, "title": "Practical Advice for Builders and Closing Thoughts" }
+  ]
+}

@@ -36,6 +36,63 @@
     </itunes:category>
 
     <item>
+      <title>Episode 9 - Edvin Teskeredžić</title>
+      <description><![CDATA[Episode 9 features Edvin Teskeredžić, a Senior AI Software Engineer at Infobip, covering FastAPI and Pydantic AI microservices, evaluating non-deterministic LLM outputs, securing MCP servers, mentoring engineers, and the FastAPI Conference in Amsterdam.]]></description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:summary><![CDATA[Episode 9 features Edvin Teskeredžić, a Senior AI Software Engineer at Infobip. We discuss building AI-powered backends with FastAPI and Pydantic AI, measuring reliability and LLM quality (including Promptfoo), securing MCP servers and AI workflows, mentoring engineers and code reviews in the AI era, and highlights from the FastAPI Conference in Amsterdam.
+
+Episode notes: https://kfir-g.dev/podcast/episodes/episode9-edvin.md
+Transcript: https://kfir-g.dev/podcast/transcripts/episode9-edvin.txt
+
+Topics we cover:
+(00:00:00) Introduction to Edvin Teskeredžić's Background
+(00:02:40) Academic Roots and the Shift in AI
+(00:06:15) Designing AI Backends with FastAPI and Pydantic AI
+(00:11:40) Evaluating Non-Deterministic LLM Outputs
+(00:18:00) Securing AI Systems and MCP Servers
+(00:25:10) Measuring AI Quality and Business Alignment
+(00:32:20) Mentoring Engineers and Code Reviews in the AI Era
+(00:39:30) FastAPI Conference in Amsterdam and Constrained Optimism
+(00:44:50) Practical Advice for Builders and Closing Thoughts]]></itunes:summary>
+      <content:encoded><![CDATA[
+<p>Episode 9 features Edvin Teskeredžić, a Senior AI Software Engineer at Infobip. We discuss building AI-powered backends with FastAPI and Pydantic AI, evaluating non-deterministic LLM outputs, securing MCP servers and AI workflows, mentoring engineers and code reviews in the AI era, and highlights from the FastAPI Conference in Amsterdam.</p>
+
+<p>Episode notes: <a href="https://kfir-g.dev/podcast/episodes/episode9-edvin.md">https://kfir-g.dev/podcast/episodes/episode9-edvin.md</a></p>
+<p>Transcript: <a href="https://kfir-g.dev/podcast/transcripts/episode9-edvin.txt">https://kfir-g.dev/podcast/transcripts/episode9-edvin.txt</a></p>
+
+<p><strong>Topics we cover:</strong></p>
+<p>(00:00:00) Introduction to Edvin Teskeredžić's Background</p>
+<p>(00:02:40) Academic Roots and the Shift in AI</p>
+<p>(00:06:15) Designing AI Backends with FastAPI and Pydantic AI</p>
+<p>(00:11:40) Evaluating Non-Deterministic LLM Outputs</p>
+<p>(00:18:00) Securing AI Systems and MCP Servers</p>
+<p>(00:25:10) Measuring AI Quality and Business Alignment</p>
+<p>(00:32:20) Mentoring Engineers and Code Reviews in the AI Era</p>
+<p>(00:39:30) FastAPI Conference in Amsterdam and Constrained Optimism</p>
+<p>(00:44:50) Practical Advice for Builders and Closing Thoughts</p>
+
+<p><strong>Connect with Edvin Teskeredžić:</strong></p>
+<p>• Website: <a href="https://eteskeredzic.github.io/">https://eteskeredzic.github.io/</a></p>
+      ]]></content:encoded>
+      <enclosure 
+        url="https://op3.dev/e/media.githubusercontent.com/media/Kfir-G/kfir-g.github.io/refs/heads/main/docs/podcast/audio-files/episode9-edvin.mp3"
+        type="audio/mpeg"
+        length="47360000"/>
+      <guid>code-with-mate-episode-9</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>00:49:20</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>9</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://kfir-g.github.io/podcast/chapters/episode9-edvin.json" type="application/json" />
+      <podcast:transcript url="https://kfir-g.github.io/podcast/transcripts/episode9-edvin.txt" type="text/plain" />
+      <podcast:person role="host">Kfir</podcast:person>
+      <podcast:person role="guest" href="https://eteskeredzic.github.io/">Edvin Teskeredžić</podcast:person>
+      <podcast:location geo="geo:43.8563,18.4131" osm="R2567380" country="BA">Sarajevo, Bosnia and Herzegovina</podcast:location>
+    </item>
+
+    <item>
       <title>Episode 8 - Frank Hoffmann</title>
       <description><![CDATA[Episode 8 features Frank Hoffmann, an open-source developer and the creator of Python libraries like Inline Snapshot, Code Crumbs, and PySource Minimize...]]></description>
       <pubDate>Sun, 22 Aug 2026 00:00:00 +0000</pubDate>
@@ -269,6 +326,7 @@ Topics we cover:
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <podcast:person role="host">Kfir</podcast:person>
+      <podcast:person role="guest" href="https://www.linkedin.com/in/roberto-garcia-navarro/">Roberto J. García Navarro</podcast:person>
       <podcast:location geo="geo:43.3623,-8.4115" osm="R342632" country="ES">A Coruña, Spain</podcast:location>
     </item>
 

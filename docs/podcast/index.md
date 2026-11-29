@@ -29,6 +29,12 @@ These step-by-step guides (with screenshots) will show you exactly how:
 
 ## Episodes
 
+### [Episode 9 - Edvin Teskeredžić](episodes/episode9-edvin.md)
+
+**Date: 2026-11-29**
+
+Episode 9 features Edvin Teskeredžić, a Senior AI Software Engineer at Infobip. In this episode, we dive deep into building production-grade AI microservices with FastAPI and Pydantic AI, evaluating non-deterministic LLM outputs with frameworks like Promptfoo, securing MCP servers against privilege escalation, mentoring junior engineers in the AI era, and highlights from the first-ever FastAPI Conference in Amsterdam.
+
 ### [Episode 8 - Frank Hoffman](episodes/episode8-frank.md)
 
 **Date: 2026-08-22**
