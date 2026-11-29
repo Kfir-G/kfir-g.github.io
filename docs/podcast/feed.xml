@@ -74,10 +74,22 @@ Topics we cover:
 <p><strong>Connect with Edvin Teskeredžić:</strong></p>
 <p>• Website: <a href="https://eteskeredzic.github.io/">https://eteskeredzic.github.io/</a></p>
       ]]></content:encoded>
-      <enclosure 
-        url="https://op3.dev/e/media.githubusercontent.com/media/Kfir-G/kfir-g.github.io/main/docs/podcast/audio-files/episode9-edvin.mp3"
-        type="audio/mpeg"
-        length="47360000"/>
+      <!-- Audio -->
+      <enclosure
+          url="https://op3.dev/e/media.githubusercontent.com/media/Kfir-G/kfir-g.github.io/main/docs/podcast/audio-files/episode9-edvin.mp3"
+          type="audio/mpeg"
+          length="47360000"/>
+
+      <!-- Chapters -->
+      <podcast:chapters
+          url="https://kfir-g.dev/podcast/chapters/episode9-edvin.json"
+          type="application/json" />
+
+      <!-- Transcript -->
+      <podcast:transcript
+          url="https://kfir-g.dev/podcast/transcripts/episode9-edvin.txt"
+          type="text/plain" />
+      
       <guid>code-with-mate-episode-9</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <itunes:duration>00:49:20</itunes:duration>
